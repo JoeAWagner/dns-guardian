@@ -1,0 +1,14 @@
+# Build artifacts
+build/
+dist/
+*.spec
+__pycache__/
+*.pyc
+
+# Generated reports (contain local network data — don't commit)
+dns_guardian_*.html
+dns_guardian_*.json
+
+# Build & signing scripts (private)
+Build-DNSGuardian.ps1
+Sign-*.ps1
